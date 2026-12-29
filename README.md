@@ -23,6 +23,6 @@
 <details>
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="art/tile-grow-dark.webp"><img src="art/tile-grow-light.webp" width="95%" alt="Helping people grow" align="middle"></picture></summary>
 <br>
-<p align="center">I’m passionate about building software. Click the garden to try the app I made.</p>
+<p align="center">Click the garden to try the app I made.</p>
 <p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><picture><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="art/me-grow-moving-dark.webp"><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="art/me-grow-moving-light.webp"><source media="(prefers-color-scheme: dark)" srcset="art/me-grow-dark.webp"><img src="art/me-grow-light.webp" width="95%" alt="Three flowers grow from the ground over 90 days as the sun crosses the sky"></picture></a></p>
 </details>
