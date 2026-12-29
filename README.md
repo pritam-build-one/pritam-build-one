@@ -1,4 +1,4 @@
-<a href="https://pritam-build-one.github.io/one-stop-clarity/"><picture><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="art/banner-moving-dark.webp"><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="art/banner-moving-light.webp"><source media="(prefers-color-scheme: dark)" srcset="art/banner-dark.webp"><img src="art/banner-light.webp" width="100%" alt="Hi, I’m Pritam. Salesforce developer and senior consultant who helps people grow. One app of my own, live."></picture></a>
+<a href="https://pritam-build-one.github.io/one-stop-clarity/"><picture><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="art/banner-moving-dark.webp"><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="art/banner-moving-light.webp"><source media="(prefers-color-scheme: dark)" srcset="art/banner-dark.webp"><img src="art/banner-light.webp" width="100%" alt="Hi, I’m Pritam. Salesforce developer and senior consultant. One Stop Clarity, my planner: one app of my own, live."></picture></a>
 
 <p align="center"><br><a href="https://pritam-build-one.github.io/one-stop-clarity/"><picture><source media="(prefers-color-scheme: dark)" srcset="art/open-dark.webp"><img src="art/open-light.webp" width="230" alt="Open the live app"></picture></a>&nbsp;&nbsp;<a href="https://github.com/pritam-build-one/one-stop-clarity"><picture><source media="(prefers-color-scheme: dark)" srcset="art/code-dark.webp"><img src="art/code-light.webp" width="191" alt="See the code"></picture></a></p>
 
@@ -23,6 +23,6 @@
 <details>
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="art/tile-grow-dark.webp"><img src="art/tile-grow-light.webp" width="95%" alt="Helping people grow" align="middle"></picture></summary>
 <br>
-<p align="center">I’m passionate about building software that helps people grow. Click the garden to try the app I made.</p>
+<p align="center">I’m passionate about building software. Click the garden to try the app I made.</p>
 <p align="center"><a href="https://pritam-build-one.github.io/one-stop-clarity/"><picture><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="art/me-grow-moving-dark.webp"><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="art/me-grow-moving-light.webp"><source media="(prefers-color-scheme: dark)" srcset="art/me-grow-dark.webp"><img src="art/me-grow-light.webp" width="95%" alt="Three flowers grow from the ground over 90 days as the sun crosses the sky"></picture></a></p>
 </details>
